@@ -18,7 +18,6 @@ public class BinaryConverter
     }
     Console.WriteLine("That's not a valid integer. Try again.");
     }
-    Console.WriteLine($"Your number is {number}");
     if (number == 0 )
         {
             Console.WriteLine(0);
