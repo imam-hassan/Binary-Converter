@@ -1,0 +1,14 @@
+C:\Users\Owner\Binary-Converter\bin\Debug\net10.0\..exe
+C:\Users\Owner\Binary-Converter\bin\Debug\net10.0\..deps.json
+C:\Users\Owner\Binary-Converter\bin\Debug\net10.0\..runtimeconfig.json
+C:\Users\Owner\Binary-Converter\bin\Debug\net10.0\..dll
+C:\Users\Owner\Binary-Converter\bin\Debug\net10.0\..pdb
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..AssemblyInfoInputs.cache
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..AssemblyInfo.cs
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..csproj.CoreCompileInputs.cache
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..dll
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\refint\..dll
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..pdb
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\..genruntimeconfig.cache
+C:\Users\Owner\Binary-Converter\obj\Debug\net10.0\ref\..dll
